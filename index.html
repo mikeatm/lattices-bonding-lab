@@ -53,9 +53,6 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 .steps th:first-child,.steps td:first-child{text-align:left;color:var(--mut);font-weight:500}
 .quiz button{display:block;width:100%;text-align:left;margin:5px 0}
 .ok{color:var(--b);font-weight:600}.no{color:var(--a);font-weight:600}
-#errata{display:none;padding:18px max(4vw,16px) 40px;max-width:980px}#errata.on{display:block}
-#errata table{width:100%;border-collapse:collapse}#errata td,#errata th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-#errata th{font-weight:600}
 .key{display:inline-block;width:12px;height:12px;border-radius:50%;vertical-align:-1px;margin-right:4px}
 @media(max-width:900px){section.on{grid-template-columns:minmax(0,1fr)}.fig{height:62vh}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
@@ -95,7 +92,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="card quiz"><h3>Example 4, as a quick poll</h3>
 <button class="btn" data-q="1">(a) 2.27 × 10<sup>39</sup></button><button class="btn" data-q="0">(b) 4.77 × 10<sup>7</sup></button><button class="btn" data-q="0">(c) 1.9 × 10<sup>−19</sup></button><button class="btn" data-q="0">(d) 11.5 × 10<sup>−20</sup></button>
 <p id="qfb" aria-live="polite" style="margin:6px 0 0"></p></div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>The ratio is about 10<sup>39</sup>: gravity is irrelevant to bonding, so cohesion must be electrostatic (this is exactly the argument opening 2.1.3 and Chapter 5).</li>
 <li>Same 1/r² law, so no choice of r rescues gravity. Students often assume gravity wins "far away".</li>
 <li>Scale picture: if F<sub>g</sub> were 1 mm, F<sub>e</sub> would be about 2.4 × 10<sup>20</sup> light years, over a billion times the width of the observable universe.</li>
@@ -121,7 +118,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="read" id="wread" style="margin-top:8px"></div>
 <p id="wform" style="margin:8px 0 0;font-size:15px;color:var(--mut)"></p>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>Equilibrium spacing R<sub>0</sub> is where the <em>force</em> −dU/dR is zero, not where U is zero.</li>
 <li>Depth at R<sub>0</sub> is the binding (cohesive) energy at 0 K. For the NaCl numbers here it is about 7.9 eV per ion pair, matching section 5.5.</li>
 <li>Curvature U″(R<sub>0</sub>) acts as a spring constant: it sets elastic constants and vibration frequencies. Toggle the parabola to see where the spring picture holds.</li>
@@ -152,7 +149,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="ctl"><button class="btn fill" id="wsBuild">Build Wigner-Seitz cell step by step</button></div>
 <div class="read" id="latRead"></div>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>Only 2, 3, 4 and 6-fold rotations survive translation symmetry. Try 60° on the square lattice: it fails, and no lattice can have 5-fold symmetry.</li>
 <li>Different primitive cells have different shapes but <em>identical area</em>: one lattice point per cell (Fig. 2.2).</li>
 <li>The Wigner-Seitz cell is the most symmetric primitive cell. Built the same way in reciprocal space, it becomes the first Brillouin zone (Chapter 4).</li>
@@ -178,7 +175,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <label class="chk"><input type="checkbox" id="bLat" checked> Show lattice points</label>
 <p id="bTxt" style="margin:8px 0 0;font-size:15px"></p>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>The lattice is pure geometry; atoms enter only through the basis. Shifting the origin moves the dots but not the crystal.</li>
 <li>Graphene: every atom is carbon, yet the two sites see neighbours pointing in opposite directions. The atoms alone are <em>not</em> a Bravais lattice. Diamond is the 3D version of this (Fig. 3.12).</li>
 <li>14 Bravais lattices, but with bases and point operations: 230 space groups.</li>
@@ -204,7 +201,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="read" id="mread" style="margin-top:8px"></div>
 <label class="chk"><input type="checkbox" id="mnorm" checked> Show the [hkl] direction (normal, cubic)</label>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>A zero index means the plane is parallel to that axis (intercept at infinity), not that it passes through the origin.</li>
 <li>A plane through the origin cannot be indexed there: shift the origin to another lattice point (watch O′ move for negative indices).</li>
 <li>(200) is parallel to (100) but has half the spacing. Students who "simplify" (200) to (100) lose the extra planes that X-ray diffraction sees.</li>
@@ -233,7 +230,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <div class="read" id="cread" style="margin-top:8px"></div>
 <p id="ctally" style="margin:8px 0 0;font-size:15px"></p>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>Corner atoms count 1/8, edge 1/4, face 1/2, body 1: sc 1, bcc 2, fcc 4, diamond 8 per conventional cell.</li>
 <li>Packing fraction π/6, π√3/8, π√2/6, π√3/16. Directional covalent bonds (diamond) accept a very open structure; metals and inert gases pack densely.</li>
 <li>Diamond and NaCl are fcc with a 2-atom basis. Turn on the sublattice colours: two interpenetrating fcc lattices.</li>
@@ -256,7 +253,7 @@ ul.pts{margin:0;padding-left:18px}ul.pts li{margin:4px 0}
 <p style="margin:6px 0 0"><span class="key" style="background:var(--a)"></span>A <span class="key" style="background:var(--b);margin-left:10px"></span>B <span class="key" style="background:var(--c);margin-left:10px"></span>C</p>
 <p id="stTxt" style="margin:8px 0 0;font-size:15px"></p>
 </div>
-<div class="card"><h3>Note</h3><ul class="pts">
+<div class="card"><h3>Stress in class</h3><ul class="pts">
 <li>Both stackings give 12 nearest neighbours and the same packing fraction 0.74. They differ only from the third layer on.</li>
 <li>In ABAB, the C hollows are never filled: from the top you see open channels through the stack.</li>
 <li>Stacking faults (Chapter 6) are simply a mistake in this sequence, e.g. ABCAB<b>A</b>BC.</li>
@@ -285,7 +282,6 @@ const mix=(c,f)=>{const [r,g,b]=rgb(c);const t=f>0?255:0,k=Math.abs(f);return`rg
 
 /* ---------- tabs ---------- */
 const names=$$('#tabs button').map(b=>b.dataset.t);let cur='force';
-function show(t){if(!names.includes(t))t='force';cur=t;$$('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));$$('section').forEach(s=>s.classList.toggle('on',s.id===t));$('#errata').classList.toggle('on',t==='errata');}
 $$('#tabs button').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t;show(b.dataset.t)});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));show(location.hash.slice(1));
 
